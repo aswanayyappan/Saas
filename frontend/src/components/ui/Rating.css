@@ -1,0 +1,39 @@
+.rating {
+    display: inline-flex;
+    gap: 2px;
+}
+
+.rating-star {
+    background: none;
+    border: none;
+    cursor: default;
+    padding: 0;
+    color: var(--text-muted);
+    transition: all var(--transition-fast);
+    display: flex;
+}
+
+.rating-star.filled {
+    color: var(--accent-amber);
+}
+
+.rating-interactive .rating-star {
+    cursor: pointer;
+}
+
+.rating-interactive .rating-star:hover {
+    color: var(--accent-amber);
+    transform: scale(1.2);
+}
+
+.rating-sm .rating-star {
+    font-size: 14px;
+}
+
+.rating-md .rating-star {
+    font-size: 18px;
+}
+
+.rating-lg .rating-star {
+    font-size: 24px;
+}

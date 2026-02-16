@@ -1,0 +1,2 @@
+/* Admin Dashboard imports seller Dashboard.css for shared styles */
+@import '../seller/Dashboard.css';

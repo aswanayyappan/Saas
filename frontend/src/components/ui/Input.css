@@ -1,0 +1,100 @@
+.input-group {
+    position: relative;
+    width: 100%;
+    margin-bottom: var(--space-4);
+}
+
+.input-field {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    color: var(--text-primary);
+    font-size: var(--font-base);
+    transition: all var(--transition-base);
+}
+
+.input-field.has-icon {
+    padding-left: 2.75rem;
+}
+
+.input-field:focus {
+    border-color: var(--accent-violet);
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+    background: var(--bg-tertiary);
+}
+
+.input-field::placeholder {
+    color: var(--text-muted);
+}
+
+/* Floating Label */
+.input-label {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-tertiary);
+    font-size: var(--font-base);
+    pointer-events: none;
+    transition: all var(--transition-fast);
+    background: transparent;
+    padding: 0 0.25rem;
+}
+
+.has-icon+.input-label,
+.input-field.has-icon~.input-label {
+    left: 2.75rem;
+}
+
+.input-label.floating {
+    top: 0;
+    left: 0.75rem;
+    font-size: var(--font-xs);
+    color: var(--accent-violet-light);
+    background: var(--bg-secondary);
+    padding: 0 0.25rem;
+}
+
+.focused .input-label.floating {
+    background: var(--bg-tertiary);
+}
+
+.required-star {
+    color: var(--accent-rose);
+    margin-left: 2px;
+}
+
+/* Icon */
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-tertiary);
+    font-size: 1.1rem;
+    display: flex;
+    z-index: 1;
+}
+
+.focused .input-icon {
+    color: var(--accent-violet-light);
+}
+
+/* Error */
+.input-group.error .input-field {
+    border-color: var(--accent-rose);
+}
+
+.input-group.error .input-field:focus {
+    box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.15);
+}
+
+.input-error {
+    display: block;
+    color: var(--accent-rose);
+    font-size: var(--font-xs);
+    margin-top: var(--space-1);
+    padding-left: var(--space-1);
+}
