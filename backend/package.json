@@ -1,0 +1,22 @@
+{
+  "name": "ecom-microservices",
+  "version": "1.0.0",
+  "description": "Multi-vendor e-commerce marketplace - microservices backend",
+  "scripts": {
+    "start:gateway": "node gateway/server.js",
+    "start:auth": "node services/auth-service/server.js",
+    "start:product": "node services/product-service/server.js",
+    "start:order": "node services/order-service/server.js",
+    "start:payment": "node services/payment-service/server.js",
+    "start:notification": "node services/notification-service/server.js",
+    "start:all": "pm2 start ecosystem.config.js",
+    "stop:all": "pm2 stop all",
+    "logs": "pm2 logs",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "profile:doctor": "npx clinic doctor -- node",
+    "profile:flame": "npx clinic flame -- node"
+  },
+  "keywords": ["ecommerce", "microservices", "marketplace"],
+  "license": "MIT"
+}
